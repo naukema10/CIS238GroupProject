@@ -16,7 +16,7 @@ body, header, nav, main, footer, h1, div, img, ul {
 
 /* Style rules for body and images */
 body {
-    background-color: #fff8e7;
+    background-color: #2b1d0e;
     color: #2b1d0e;
     font-family: Georgia, 'Times New Roman', serif;
 }
@@ -78,6 +78,7 @@ nav li a {
 
 /* Style rules for main content  */
 main {
+    background-color: #fff8e7;
     padding: 4%;
 }
 
@@ -204,7 +205,7 @@ footer li {
 .map {
 	border: 2px solid #2b1d0e;
 	width: 95%;
-	height: 50%;     
+	height: 300px;
 }
 
 iframe {
@@ -246,6 +247,12 @@ iframe {
 
     .menu-link a {
         width: 50%;
+    }
+
+    /* Tablet Viewport: map size */
+    .map {
+        width: 600px;
+        height: 450px;
     }
 
     /* Tablet Viewport: style rules for footer */
@@ -293,15 +300,6 @@ iframe {
     /* Desktop Viewport: style rules for footer */
     footer a:hover {
         text-decoration: underline;
-    }
-}
-
-/* Media Query for Large Desktop Viewports */
-@media screen and (min-width: 1921px) {
-
-    #container {
-        width: 1920px;
-        margin: 0 auto;
     }
 }
 
