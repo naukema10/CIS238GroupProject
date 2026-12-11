@@ -295,6 +295,13 @@ form #submit {
         display: inline-block;
         padding: 0 0.75em;
     }
+
+	/* Tablet Viewport: Style rule for form element */
+	form {
+		width: 70%;
+		margin: 0 auto;
+	}
+	
 }
 
 /* Media Query for Desktop Viewport */
@@ -336,6 +343,12 @@ form #submit {
     footer a:hover {
         text-decoration: underline;
     }
+
+	/* Desktop Viewport: Style rules for form elements */
+	form {
+		width: auto;
+	}
+	
 }
 
 /* Media Query for Print */
